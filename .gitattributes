@@ -1,0 +1,2 @@
+Running[[:space:]]Power_Data/resources.assets filter=lfs diff=lfs merge=lfs -text
+Running[[:space:]]Power_Data/resources.assets.resS filter=lfs diff=lfs merge=lfs -text
